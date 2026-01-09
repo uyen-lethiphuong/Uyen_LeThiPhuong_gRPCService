@@ -1,0 +1,19 @@
+﻿@model Dictionary<string, string>
+<h2>Task Status</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Author</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Key</td>
+                <td>@p.Value</td>
+            </tr>
+        }
+    </tbody>
+</table>
